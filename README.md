@@ -1,16 +1,72 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Kanishka Joshi 👋</h1>
 
-<!--
-**KANI11112004/KANI11112004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Computer Science & Engineering Student</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Interested in backend development, problem-solving, and building practical software applications.
+  I enjoy understanding how things work behind the scenes and developing structured, maintainable solutions.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,hibernate,git,github,maven,postman" alt="Tech Stack and Tools" />
+</p>
+
+<br>
+
+---
+
+## 🚀 Featured Project
+
+### [Student Deadline & Exam Planner API](https://github.com/KANI11112004/Student_Deadline_And_Exam_Planner)
+
+A RESTful backend application designed to help students organize their academic workload by managing independent tasks, deadlines, and exam-linked preparation tasks.
+
+**Key Features**
+
+- 🔐 JWT-based authentication and authorization
+- 📝 Task management with optional exam association
+- 👤 User-specific data access and isolation
+- 🔎 Pagination and filtering
+- ⚙️ Centralized exception handling
+- 🧪 Unit testing with JUnit 5 and Mockito
+
+**Built With:** Java · Spring Boot · Spring Security · Spring Data JPA · PostgreSQL
+
+<br>
+
+---
+
+## 🌱 Currently Learning
+
+- Strengthening Core Java and Spring Boot fundamentals
+- Practicing Data Structures & Algorithms in Java
+- Understanding backend architecture and software engineering practices
+- Building maintainable and testable applications
+
+<br>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:YOUR_EMAIL_ADDRESS">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<br>
+
+<p align="center">
+  <i>Always learning, building, and improving.</i>
+</p>
